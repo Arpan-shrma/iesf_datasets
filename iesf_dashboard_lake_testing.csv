@@ -1,0 +1,839 @@
+test_id,latitude,longitude,grid_id,management_zone,waterbody_name,surveyor,test_date,test_time,air_temperature,wind_speed,ph,water_clarity_m,depth_m,water_temperature_c,dissolved_oxygen_percent,dissolved_oxygen_mg_l,notes,data_type,dashboard
+LAKE_TEST_000001,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),0,21.30,110.30,9.73,,water_quality_test,lake_testing
+LAKE_TEST_000002,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),1,21.30,110.10,9.76,,water_quality_test,lake_testing
+LAKE_TEST_000003,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),2,21.30,109.90,9.75,,water_quality_test,lake_testing
+LAKE_TEST_000004,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),3,21.30,109.80,9.74,,water_quality_test,lake_testing
+LAKE_TEST_000005,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),4,21.00,109.00,9.73,,water_quality_test,lake_testing
+LAKE_TEST_000006,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),5,20.80,107.90,9.66,,water_quality_test,lake_testing
+LAKE_TEST_000007,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),6,18.80,139.90,12.86,,water_quality_test,lake_testing
+LAKE_TEST_000008,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),7,17.80,138.40,13.17,,water_quality_test,lake_testing
+LAKE_TEST_000009,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),8,15.20,130.90,13.08,,water_quality_test,lake_testing
+LAKE_TEST_000010,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),9,11.60,112.00,11.98,,water_quality_test,lake_testing
+LAKE_TEST_000011,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),10,10.90,47.00,5.18,,water_quality_test,lake_testing
+LAKE_TEST_000012,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),11,10.44,24.00,2.65,,water_quality_test,lake_testing
+LAKE_TEST_000013,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),12,10.20,6.30,0.68,,water_quality_test,lake_testing
+LAKE_TEST_000014,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Thursday, September 5, 2024",,24,4,8.25,8.5 (secchi),13,10.30,4.30,0.48,,water_quality_test,lake_testing
+LAKE_TEST_000015,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),0,21.40,104.20,9.23,,water_quality_test,lake_testing
+LAKE_TEST_000016,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),1,21.20,103.90,9.23,,water_quality_test,lake_testing
+LAKE_TEST_000017,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),2,21.10,103.70,9.22,,water_quality_test,lake_testing
+LAKE_TEST_000018,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),3,21.10,103.50,9.21,,water_quality_test,lake_testing
+LAKE_TEST_000019,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),4,21.00,103.40,9.21,,water_quality_test,lake_testing
+LAKE_TEST_000020,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),5,21.00,103.00,9.19,,water_quality_test,lake_testing
+LAKE_TEST_000021,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),6,19.60,146.80,13.20,,water_quality_test,lake_testing
+LAKE_TEST_000022,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),7,15.70,126.50,12.67,,water_quality_test,lake_testing
+LAKE_TEST_000023,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),8,13.10,121.80,12.80,,water_quality_test,lake_testing
+LAKE_TEST_000024,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),9,11.50,128.10,14.03,,water_quality_test,lake_testing
+LAKE_TEST_000025,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),10,10.40,124.50,13.97,,water_quality_test,lake_testing
+LAKE_TEST_000026,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),11,9.60,120.30,13.69,,water_quality_test,lake_testing
+LAKE_TEST_000027,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),12,9.10,113.90,13.16,,water_quality_test,lake_testing
+LAKE_TEST_000028,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),13,8.70,96.50,11.38,,water_quality_test,lake_testing
+LAKE_TEST_000029,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),14,8.40,58.10,6.79,,water_quality_test,lake_testing
+LAKE_TEST_000030,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),15,8.20,29.30,3.41,,water_quality_test,lake_testing
+LAKE_TEST_000031,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),16,8.30,30.00,3.49,,water_quality_test,lake_testing
+LAKE_TEST_000032,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),17,8.20,19.60,2.28,,water_quality_test,lake_testing
+LAKE_TEST_000033,44.96157,-77.617378,IESF_0440,Park_Edge,Blue Seas North,"GW, JB","Thursday, September 5, 2024",,24,3,8.16,3.5 (secchi),18,8.20,16.10,1.86,,water_quality_test,lake_testing
+LAKE_TEST_000034,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),0,12.90,106.70,11.26,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000035,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),1,12.90,106.70,11.27,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000036,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),2,12.10,105.00,11.31,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000037,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),3,11.90,104.80,11.32,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000038,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),4,11.90,104.40,11.29,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000039,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),5,11.80,104.10,11.28,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000040,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),6,11.80,103.90,11.26,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000041,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),7,11.70,103.60,11.24,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000042,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),8,11.70,103.40,11.21,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000043,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),9,11.70,103.10,11.20,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000044,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),10,10.20,115.10,12.95,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000045,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),11,9.60,92.50,10.52,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000046,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),12,9.00,59.90,6.93,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000047,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),13,8.70,18.80,2.22,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000048,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),14,8.40,5.80,0.66,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000049,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),15,8.40,3.90,0.45,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000050,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),16,8.40,3.00,0.35,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000051,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),17,8.40,2.80,0.32,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000052,44.964698,-77.616765,IESF_0468,Park_Edge,Blue Seas North,GW,"Thursday, October 31, 2024",1:45:00 PM,20,6,8.16,3.5 (secchi),18,8.40,2.60,0.30,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000053,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),0,13.60,106.40,11.11,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000054,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),1,13.20,106.40,11.16,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000055,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),2,12.90,106.10,11.21,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000056,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),3,12.10,105.20,11.32,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000057,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),4,11.90,105.20,11.38,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000058,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),5,11.80,105.10,11.38,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000059,44.963818,-77.622703,IESF_0467,Core_Park,Blue Seas North,GW,"Thursday, October 31, 2024",2:10:00 PM,20,6,8.16,3.5 (secchi),6,11.80,105.80,11.45,"NW corner of lake, on edge of dropoff",water_quality_test,lake_testing
+LAKE_TEST_000060,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),0,12.00,96.90,10.45,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000061,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),1,11.90,96.60,10.44,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000062,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),2,11.70,96.00,10.41,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000063,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),3,11.50,94.80,10.34,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000064,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),4,11.20,93.40,10.24,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000065,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),5,11.00,92.30,10.17,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000066,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),6,10.90,91.50,10.10,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000067,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),7,10.70,89.20,9.90,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000068,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),8,10.50,85.90,9.56,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000069,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),9,10.50,26.80,2.95,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000070,44.962108,-77.617533,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:30:00 AM,18,6,8.25,8.5 (secchi),10,10.70,5.10,0.62,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000071,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,0,12.70,100.00,10.62,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000072,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,1,11.70,97.30,10.59,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000073,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,2,11.10,94.00,10.33,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000074,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,3,11.10,93.30,10.27,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000075,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,4,11.00,92.80,10.23,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000076,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,5,11.00,92.60,10.22,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000077,44.959712,-77.615018,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",11:55:00 AM,18,6,,,6,11.00,92.30,10.19,"south lake, approximate deep point",water_quality_test,lake_testing
+LAKE_TEST_000078,44.961318,-77.612822,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",12:10:00 PM,19,6,,,0,11.20,102.90,11.30,"easternmost lake, near Park border",water_quality_test,lake_testing
+LAKE_TEST_000079,44.961318,-77.612822,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",12:10:00 PM,19,6,,,1,11.10,102.80,11.31,"easternmost lake, near Park border",water_quality_test,lake_testing
+LAKE_TEST_000080,44.961318,-77.612822,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",12:10:00 PM,19,6,,,2,10.50,101.20,11.32,"easternmost lake, near Park border",water_quality_test,lake_testing
+LAKE_TEST_000081,44.961318,-77.612822,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",12:10:00 PM,19,6,,,3,10.10,100.40,11.32,"easternmost lake, near Park border",water_quality_test,lake_testing
+LAKE_TEST_000082,44.961318,-77.612822,IESF_0440,Park_Edge,Blue Seas South,GW,"Thursday, October 31, 2024",12:10:00 PM,19,6,,,4,10.00,99.40,11.21,"easternmost lake, near Park border",water_quality_test,lake_testing
+LAKE_TEST_000083,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,0,1.40,87.90,12.31,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000084,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,1,3.30,90.90,12.12,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000085,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,2,3.60,90.60,12.00,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000086,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,3,3.70,90.30,11.94,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000087,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,4,3.70,90.20,11.91,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000088,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,5,3.70,89.90,11.88,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000089,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,6,3.70,89.80,11.85,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000090,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,7,3.70,89.70,11.83,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000091,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,8,3.70,89.50,11.81,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000092,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,9,3.70,89.40,11.80,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000093,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,10,3.70,89.30,11.78,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000094,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,11,3.80,89.10,11.73,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000095,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,12,3.90,87.90,11.54,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000096,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,13,3.90,87.00,11.42,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000097,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,14,4.10,79.20,10.35,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000098,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,15,4.30,64.40,8.33,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000099,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,16,4.70,43.20,5.54,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000100,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,17,5.00,12.20,1.53,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000101,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,18,5.00,9.00,1.13,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000102,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,19,5.10,7.30,0.92,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000103,44.96424,-77.619638,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Friday, January 10, 2025",1:30:00 PM,-7,1,,,20,5.10,6.50,0.80,"north lake, deep point",water_quality_test,lake_testing
+LAKE_TEST_000104,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,0,1.70,83.80,11.60,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000105,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,1,3.40,83.70,11.12,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000106,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,2,3.60,83.20,11.00,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000107,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,3,3.70,82.90,10.96,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000108,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,4,3.70,82.70,10.93,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000109,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,5,3.80,82.00,10.82,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000110,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,6,3.90,79.40,10.42,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000111,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,7,4.10,73.70,9.60,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000112,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,8,4.30,66.40,8.61,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000113,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,9,4.50,46.60,5.99,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000114,44.962448,-77.617917,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Friday, January 10, 2025",1:00:00 PM,-7,1,,,10,4.60,38.90,4.00,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000115,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,0,0.40,90.40,13.09,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000116,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,1,3.40,90.20,11.97,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000117,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,2,3.80,87.10,11.46,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000118,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,3,3.90,86.30,11.32,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000119,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,4,4.00,85.60,11.22,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000120,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,5,4.00,85.20,11.18,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000121,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,6,3.90,84.90,11.14,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000122,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,7,3.90,84.00,11.04,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000123,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,8,4.00,81.90,10.71,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000124,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,9,3.90,81.40,10.71,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000125,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,10,3.90,80.80,10.60,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000126,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,11,3.90,79.20,10.39,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000127,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,12,3.90,77.80,10.20,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000128,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,13,4.20,62.50,8.16,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000129,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,14,4.40,44.30,5.74,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000130,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,15,4.60,37.30,4.81,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000131,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,16,5.00,10.70,1.56,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000132,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,17,5.40,6.50,0.81,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000133,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,18,5.40,4.90,0.61,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000134,44.964122,-77.620155,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, March 19, 2025",12:45:00 PM,-12,5,,,19,5.50,4.30,0.54,"middle lake, near deep spot",water_quality_test,lake_testing
+LAKE_TEST_000135,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,0,0.60,83.80,12.05,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000136,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,1,3.20,83.20,11.07,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000137,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,2,3.80,74.30,9.74,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000138,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,3,3.90,72.50,9.52,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000139,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,4,4.10,67.60,8.82,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000140,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,5,4.00,67.00,8.79,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000141,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,6,4.40,50.60,4.56,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000142,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,7,4.50,42.50,5.95,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000143,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,8,4.70,27.50,5.57,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000144,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,9,5.10,8.00,0.98,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000145,44.962583,-77.618042,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, March 19, 2025",1:40:00 PM,-13,5,,,10,5.10,5.80,0.71,"open, near shore",water_quality_test,lake_testing
+LAKE_TEST_000146,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,0,0.70,86.00,12.36,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000147,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,1,2.50,90.20,12.29,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000148,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,2,3.30,90.50,12.07,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000149,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,3,3.50,90.30,12.01,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000150,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,4,3.50,90.10,11.96,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000151,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,5,3.50,89.90,11.92,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000152,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,6,3.60,89.70,11.88,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000153,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,7,3.60,89.50,11.86,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000154,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,8,3.70,89.30,11.79,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000155,44.96375,-77.62201,IESF_0467,Core_Park,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",1:40:00 PM,-15,3,,,9,3.80,88.70,11.68,west side of lake at drop off,water_quality_test,lake_testing
+LAKE_TEST_000156,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,0,0.70,85.80,12.27,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000157,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,1,2.50,89.60,12.20,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000158,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,2,3.30,90.40,12.06,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000159,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,3,3.50,90.10,11.99,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000160,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,4,3.50,89.90,11.93,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000161,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,5,3.60,89.70,11.90,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000162,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,6,3.60,89.60,11.87,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000163,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,7,3.60,89.40,11.84,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000164,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,8,3.70,89.30,11.80,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000165,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,9,3.70,88.60,11.68,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000166,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,10,3.80,88.00,11.60,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000167,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,11,3.80,87.00,11.45,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000168,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,12,4.00,83.60,10.82,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000169,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,13,4.10,75.60,9.86,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000170,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,14,4.20,64.70,8.42,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000171,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,15,4.40,49.40,6.41,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000172,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,16,4.60,43.30,3.95,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000173,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,17,5.10,7.50,0.92,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000174,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,18,5.20,5.90,0.73,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000175,44.964447,-77.6197,IESF_0468,Park_Edge,Blue Seas North,"GW, JB","Wednesday, February 5, 2025",12:20:00 PM,-15,3,,,19,5.20,5.10,0.64,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000176,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,0,0.10,88.70,12.94,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000177,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,1,2.80,82.40,11.07,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000178,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,2,3.40,80.20,10.67,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000179,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,3,3.50,79.80,10.58,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000180,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,4,3.70,79.00,10.49,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000181,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,5,3.80,78.40,10.32,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000182,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,6,3.90,75.00,9.83,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000183,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,7,4.00,71.30,9.33,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000184,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,8,4.20,62.40,8.12,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000185,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,9,4.50,43.40,5.62,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000186,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,10,4.50,34.00,4.37,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000187,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,11,4.70,18.60,2.47,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000188,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,12,4.90,7.60,0.97,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000189,44.962288,-77.627552,IESF_0439,Core_Park,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:00:00 PM,-13,3,,,13,5.10,4.90,0.62,"deep spot, closer to center",water_quality_test,lake_testing
+LAKE_TEST_000190,44.960105,-77.617442,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:30:00 PM,-12,3,,,0,0.10,86.50,12.60,soft spot in the middle of the lake,water_quality_test,lake_testing
+LAKE_TEST_000191,44.960105,-77.617442,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:30:00 PM,-12,3,,,1,2.30,79.20,10.84,soft spot in the middle of the lake,water_quality_test,lake_testing
+LAKE_TEST_000192,44.960105,-77.617442,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:30:00 PM,-12,3,,,2,5.30,81.30,10.83,soft spot in the middle of the lake,water_quality_test,lake_testing
+LAKE_TEST_000193,44.960105,-77.617442,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:30:00 PM,-12,3,,,3,3.60,79.40,10.54,soft spot in the middle of the lake,water_quality_test,lake_testing
+LAKE_TEST_000194,44.960105,-77.617442,IESF_0440,Park_Edge,Blue Seas South,"GW, JB","Wednesday, February 5, 2025",1:30:00 PM,-12,3,,,4,3.80,73.40,9.71,soft spot in the middle of the lake,water_quality_test,lake_testing
+LAKE_TEST_000195,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,0,0.40,65.50,9.47,,water_quality_test,lake_testing
+LAKE_TEST_000196,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,1,3.50,70.40,9.31,,water_quality_test,lake_testing
+LAKE_TEST_000197,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,2,3.90,70.50,9.28,,water_quality_test,lake_testing
+LAKE_TEST_000198,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,3,4.00,69.60,9.13,,water_quality_test,lake_testing
+LAKE_TEST_000199,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,4,4.20,67.70,8.79,,water_quality_test,lake_testing
+LAKE_TEST_000200,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,5,4.50,57.00,7.41,,water_quality_test,lake_testing
+LAKE_TEST_000201,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,6,4.80,48.40,6.18,,water_quality_test,lake_testing
+LAKE_TEST_000202,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,7,5.00,33.60,4.28,,water_quality_test,lake_testing
+LAKE_TEST_000203,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,8,5.20,20.50,2.60,,water_quality_test,lake_testing
+LAKE_TEST_000204,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,9,5.30,9.80,1.24,,water_quality_test,lake_testing
+LAKE_TEST_000205,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,10,5.60,4.10,0.51,,water_quality_test,lake_testing
+LAKE_TEST_000206,44.954808,-77.657873,IESF_0436,Core_Park,Chain,GW,"Thursday, February 29, 2024",11:45:00 AM,-11,5,,,11,6.00,1.80,0.22,,water_quality_test,lake_testing
+LAKE_TEST_000207,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),0,17.70,102.10,9.73,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000208,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),1,17.70,101.90,9.72,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000209,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),2,17.60,101.80,9.72,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000210,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),3,17.60,101.30,9.68,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000211,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),4,17.50,100.70,9.64,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000212,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),5,17.10,100.10,9.66,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000213,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),6,16.00,104.20,10.31,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000214,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),7,13.70,42.70,4.43,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000215,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),8,12.90,4.80,0.50,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000216,44.954927,-77.658355,IESF_0436,Core_Park,Chain Lakes,GW/JB,"Monday, September 9, 2024",2:15:00 PM,13,1,8.12,8 (secchi),9,12.70,3.80,0.40,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000217,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,0,10.30,92.60,10.37,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000218,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,1,10.00,91.70,10.35,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000219,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,2,9.80,91.10,10.33,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000220,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,3,9.70,90.80,10.32,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000221,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,4,9.70,90.50,10.30,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000222,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,5,9.60,90.20,10.28,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000223,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,6,9.60,90.00,10.25,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000224,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,7,9.50,89.30,10.20,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000225,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,8,9.50,88.90,20.15,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000226,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,9,9.00,73.10,8.45,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000227,44.955272,-77.658197,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:10:00 PM,18,5,,,10,9.00,4.10,0.46,"Deep point, between cache and campsite 83",water_quality_test,lake_testing
+LAKE_TEST_000228,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,0,10.10,96.30,10.87,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000229,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,1,9.80,96.20,10.93,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000230,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,2,9.20,95.10,10.94,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000231,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,3,9.00,94.40,10.91,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000232,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,4,8.90,94.10,10.90,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000233,44.959347,-77.665932,IESF_0436,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",3:00:00 PM,19,5,,,5,8.90,93.50,10.83,"North end of lake, past sandbar",water_quality_test,lake_testing
+LAKE_TEST_000234,44.952278,-77.652952,IESF_0409,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:30:00 PM,18,5,,,0,10.20,97.60,10.96,south end of lake near Chain Wetlands,water_quality_test,lake_testing
+LAKE_TEST_000235,44.952278,-77.652952,IESF_0409,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:30:00 PM,18,5,,,1,8.30,94.60,11.13,south end of lake near Chain Wetlands,water_quality_test,lake_testing
+LAKE_TEST_000236,44.952278,-77.652952,IESF_0409,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:30:00 PM,18,5,,,2,8.00,93.20,11.04,south end of lake near Chain Wetlands,water_quality_test,lake_testing
+LAKE_TEST_000237,44.952278,-77.652952,IESF_0409,Core_Park,Chain Lakes,GW,"Wednesday, October 30, 2024",2:30:00 PM,18,5,,,3,7.80,94.70,11.30,south end of lake near Chain Wetlands,water_quality_test,lake_testing
+LAKE_TEST_000238,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,0,0.40,92.70,13.38,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000239,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,1,2.80,95.60,12.92,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000240,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,2,2.90,94.40,12.72,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000241,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,3,3.00,93.90,12.63,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000242,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,4,3.20,92.70,12.37,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000243,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,5,3.40,91.70,12.22,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000244,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,6,3.50,86.70,11.51,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000245,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,7,3.80,68.40,9.03,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000246,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,8,4.10,47.70,9.21,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000247,44.954953,-77.65838,IESF_0436,Core_Park,Chain Lakes,GW,"Thursday, January 9, 2025",12:30:00 PM,-14,6,,,9,4.20,40.60,5.27,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000248,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,0,0.50,78.70,11.38,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000249,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,1,3.80,83.00,10.88,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000250,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,2,4.30,79.80,10.37,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000251,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,3,4.20,76.20,9.90,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000252,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,4,4.10,71.50,9.31,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000253,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,5,4.10,63.50,8.29,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000254,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,6,4.50,48.80,4.30,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000255,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,7,4.70,33.50,4.31,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000256,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,8,5.10,12.10,1.54,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000257,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,9,5.40,7.50,0.95,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000258,44.955012,-77.6575,IESF_0436,Core_Park,Chain Lakes,GW,"Friday, March 21, 2025",12:20:00 PM,2,4,,,10,5.50,0.40,0.79,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000259,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,0,15.20,103.60,10.40,0,water_quality_test,lake_testing
+LAKE_TEST_000260,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,1,15.20,103.80,10.44,0,water_quality_test,lake_testing
+LAKE_TEST_000261,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,2,15.00,103.70,10.46,0,water_quality_test,lake_testing
+LAKE_TEST_000262,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,3,13.10,103.20,11.10,0,water_quality_test,lake_testing
+LAKE_TEST_000263,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,4,11.20,98.40,10.80,0,water_quality_test,lake_testing
+LAKE_TEST_000264,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,5,10.00,100.10,11.33,0,water_quality_test,lake_testing
+LAKE_TEST_000265,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,6,9.30,99.10,11.40,0,water_quality_test,lake_testing
+LAKE_TEST_000266,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,7,8.70,96.30,11.21,0,water_quality_test,lake_testing
+LAKE_TEST_000267,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,8,8.20,95.30,11.24,0,water_quality_test,lake_testing
+LAKE_TEST_000268,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,9,7.80,84.20,10.08,0,water_quality_test,lake_testing
+LAKE_TEST_000269,44.980424,-77.631536,IESF_0495,Park_Edge,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,10,7.50,3.60,0.42,0,water_quality_test,lake_testing
+LAKE_TEST_000270,44.985721,-77.636334,IESF_0522,Buffer_0_2km,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,0,16.00,107.10,10.49,0,water_quality_test,lake_testing
+LAKE_TEST_000271,44.985721,-77.636334,IESF_0522,Buffer_0_2km,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,1,15.80,104.40,10.34,0,water_quality_test,lake_testing
+LAKE_TEST_000272,44.985721,-77.636334,IESF_0522,Buffer_0_2km,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,2,15.70,104.90,10.38,0,water_quality_test,lake_testing
+LAKE_TEST_000273,44.985721,-77.636334,IESF_0522,Buffer_0_2km,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,3,13.00,102.10,10.69,0,water_quality_test,lake_testing
+LAKE_TEST_000274,44.985721,-77.636334,IESF_0522,Buffer_0_2km,Chain Lakes,GW,"Wednesday, May 7, 2025",1:03:00 PM,14,4,,,4,12.00,,,0,water_quality_test,lake_testing
+LAKE_TEST_000275,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,0,0.20,88.30,12.83,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000276,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,1,2.20,83.90,11.55,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000277,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,2,3.10,92.40,12.41,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000278,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,3,3.40,91.70,12.21,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000279,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,4,3.50,89.40,11.89,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000280,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,5,3.60,86.30,11.44,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000281,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,6,3.80,69.50,9.12,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000282,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,7,4.20,48.30,6.29,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000283,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,8,4.40,34.20,4.50,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000284,44.97306,-77.66183,IESF_0492,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:00:00 PM,-4,3,,,9,4.90,22.90,2.94,Deep spot,water_quality_test,lake_testing
+LAKE_TEST_000285,44.952225,-77.653288,IESF_0409,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:45:00 PM,-2,3,,,0,0.00,70.20,10.27,South end of lake,water_quality_test,lake_testing
+LAKE_TEST_000286,44.952225,-77.653288,IESF_0409,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:45:00 PM,-2,3,,,1,2.50,18.20,2.48,South end of lake,water_quality_test,lake_testing
+LAKE_TEST_000287,44.952225,-77.653288,IESF_0409,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:45:00 PM,-2,3,,,2,3.60,9.60,1.24,South end of lake,water_quality_test,lake_testing
+LAKE_TEST_000288,44.952225,-77.653288,IESF_0409,Core_Park,Chain Lakes,GW,"Thursday, February 6, 2025",1:45:00 PM,-2,3,,,3,5.10,5.80,0.74,South end of lake,water_quality_test,lake_testing
+LAKE_TEST_000289,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,0,1.20,61.10,8.60,,water_quality_test,lake_testing
+LAKE_TEST_000290,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,1,3.40,40.30,5.38,,water_quality_test,lake_testing
+LAKE_TEST_000291,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,2,4.20,27.00,3.54,,water_quality_test,lake_testing
+LAKE_TEST_000292,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,3,4.20,8.40,1.10,,water_quality_test,lake_testing
+LAKE_TEST_000293,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,4,4.30,4.60,0.52,,water_quality_test,lake_testing
+LAKE_TEST_000294,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,5,4.40,3.40,0.41,,water_quality_test,lake_testing
+LAKE_TEST_000295,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,6,4.30,2.70,0.35,,water_quality_test,lake_testing
+LAKE_TEST_000296,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,7,4.40,2.40,0.32,,water_quality_test,lake_testing
+LAKE_TEST_000297,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,8,4.60,2.30,0.30,,water_quality_test,lake_testing
+LAKE_TEST_000298,44.97339,-77.66185,IESF_0492,Core_Park,Taits Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,9,4.80,2.20,0.29,,water_quality_test,lake_testing
+LAKE_TEST_000299,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,0,0.20,26.50,3.83,,water_quality_test,lake_testing
+LAKE_TEST_000300,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,1,2.90,23.40,3.11,,water_quality_test,lake_testing
+LAKE_TEST_000301,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,2,3.60,21.70,2.85,,water_quality_test,lake_testing
+LAKE_TEST_000302,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,3,4.00,11.50,1.51,,water_quality_test,lake_testing
+LAKE_TEST_000303,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,4,4.30,6.00,0.78,,water_quality_test,lake_testing
+LAKE_TEST_000304,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,5,4.10,5.50,0.73,,water_quality_test,lake_testing
+LAKE_TEST_000305,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,6,4.00,1.70,0.23,,water_quality_test,lake_testing
+LAKE_TEST_000306,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,7,4.10,0.90,0.11,,water_quality_test,lake_testing
+LAKE_TEST_000307,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,8,4.20,0.40,0.06,,water_quality_test,lake_testing
+LAKE_TEST_000308,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,9,4.20,0.20,0.03,,water_quality_test,lake_testing
+LAKE_TEST_000309,44.973328,-77.66182,IESF_0492,Core_Park,Taits Lake,GW,"Thursday, February 29, 2024",1:15:00 PM,-11,6,,,10,4.70,0.20,0.02,,water_quality_test,lake_testing
+LAKE_TEST_000310,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),0,16.20,54.50,5.36,,water_quality_test,lake_testing
+LAKE_TEST_000311,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),1,16.30,54.30,5.33,,water_quality_test,lake_testing
+LAKE_TEST_000312,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),2,16.30,52.70,5.16,,water_quality_test,lake_testing
+LAKE_TEST_000313,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),3,16.10,47.40,4.67,,water_quality_test,lake_testing
+LAKE_TEST_000314,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),4,15.70,38.70,3.83,,water_quality_test,lake_testing
+LAKE_TEST_000315,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),5,12.20,5.20,0.55,,water_quality_test,lake_testing
+LAKE_TEST_000316,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),6,9.40,3.60,0.40,,water_quality_test,lake_testing
+LAKE_TEST_000317,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),7,8.20,2.30,0.26,,water_quality_test,lake_testing
+LAKE_TEST_000318,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),8,6.90,1.50,0.19,,water_quality_test,lake_testing
+LAKE_TEST_000319,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),9,6.30,1.20,0.15,,water_quality_test,lake_testing
+LAKE_TEST_000320,44.973238,-77.661567,IESF_0492,Core_Park,Taits Lake,GW/JB,"Monday, September 9, 2024",12:30:00 PM,12,1,7.45,4 (secchi),10,6.10,1.10,0.13,,water_quality_test,lake_testing
+LAKE_TEST_000321,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),0,10.20,62.50,7.02,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000322,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),1,9.30,59.10,6.80,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000323,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),2,8.50,55.60,6.48,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000324,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),3,8.30,52.00,6.11,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000325,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),4,8.20,48.90,5.76,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000326,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),5,8.10,47.10,5.58,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000327,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),6,8.00,46.10,5.42,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000328,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),7,6.90,7.00,0.84,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000329,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),8,6.40,4.40,0.54,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000330,44.973405,-77.661975,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",3:40:00 PM,19,5,7.45,4 (secchi),9,6.20,3.40,0.42,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000331,44.97283,-77.661065,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",4:00:00 PM,19,5,7.45,4 (secchi),0,10.20,62.50,7.06,near southeast inflow,water_quality_test,lake_testing
+LAKE_TEST_000332,44.97283,-77.661065,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",4:00:00 PM,19,5,7.45,4 (secchi),1,9.70,61.10,6.93,near southeast inflow,water_quality_test,lake_testing
+LAKE_TEST_000333,44.97283,-77.661065,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",4:00:00 PM,19,5,7.45,4 (secchi),2,8.50,51.80,6.07,near southeast inflow,water_quality_test,lake_testing
+LAKE_TEST_000334,44.97283,-77.661065,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",4:00:00 PM,19,5,7.45,4 (secchi),3,8.30,50.60,5.94,near southeast inflow,water_quality_test,lake_testing
+LAKE_TEST_000335,44.97283,-77.661065,IESF_0492,Core_Park,Taits Lake,GW,"Wednesday, October 30, 2024",4:00:00 PM,19,5,7.45,4 (secchi),4,8.20,48.20,5.68,near southeast inflow,water_quality_test,lake_testing
+LAKE_TEST_000336,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),0,0.60,53.60,7.70,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000337,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),1,3.40,47.00,6.22,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000338,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),2,3.70,44.40,5.86,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000339,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),3,3.80,37.20,4.89,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000340,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),4,3.80,29.00,3.82,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000341,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),5,3.90,19.70,2.58,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000342,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),6,4.00,8.60,1.10,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000343,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),7,3.90,6.60,0.84,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000344,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),8,3.90,4.80,0.62,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000345,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),9,4.20,3.90,0.50,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000346,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),10,4.50,3.50,0.44,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000347,44.973573,-77.661868,IESF_0492,Core_Park,Taits Lake,GW,"Tuesday, January 7, 2025",2:30:00 PM,-10,5,7.45,4 (secchi),11,4.60,3.30,0.42,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000348,44.97306,-77.66183,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.45,4 (secchi),0,0.40,25.50,3.69,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000349,44.97306,-77.66183,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.45,4 (secchi),1,2.80,18.80,2.53,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000350,44.97306,-77.661831,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.46,5 (secchi),2,3.50,12.70,1.64,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000351,44.97306,-77.661832,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.47,6 (secchi),3,3.70,6.90,0.88,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000352,44.97306,-77.661833,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.48,7 (secchi),4,3.60,5.20,0.67,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000353,44.97306,-77.661834,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.49,8 (secchi),5,3.60,4.50,0.60,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000354,44.97306,-77.661835,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.50,9 (secchi),6,3.60,4.00,0.52,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000355,44.97306,-77.661836,IESF_0492,Core_Park,Taits Lake,GW,45694,0.5,-6,3,7.51,10 (secchi),7,3.70,3.60,0.47,"Water level is dramatically lower in front of campsite, 30 yards from shore, 6-8 inch soft snow",water_quality_test,lake_testing
+LAKE_TEST_000356,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),0,16.40,100.50,9.84,,water_quality_test,lake_testing
+LAKE_TEST_000357,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),1,14.60,91.80,9.48,,water_quality_test,lake_testing
+LAKE_TEST_000358,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),2,11.50,95.90,10.44,,water_quality_test,lake_testing
+LAKE_TEST_000359,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),3,80.10,97.60,11.49,,water_quality_test,lake_testing
+LAKE_TEST_000360,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),4,5.50,41.00,5.18,,water_quality_test,lake_testing
+LAKE_TEST_000361,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),5,4.80,4.40,0.55,,water_quality_test,lake_testing
+LAKE_TEST_000362,44.987405,-77.634551,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",3:45:00 PM,16,3,7.45,4 (secchi),6,4.40,3.20,0.41,,water_quality_test,lake_testing
+LAKE_TEST_000363,44.986024,-77.633649,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",4:15:00 PM,16,3,7.45,4 (secchi),0,16.00,96.90,9.56,Outflow,water_quality_test,lake_testing
+LAKE_TEST_000364,44.986024,-77.633649,IESF_0522,Buffer_0_2km,Taits Lake,GW,"Wednesday, May 7, 2025",4:15:00 PM,16,3,7.45,4 (secchi),1,15.00,78.80,7.80,Outflow,water_quality_test,lake_testing
+LAKE_TEST_000365,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),0,21.50,81.50,7.18,,water_quality_test,lake_testing
+LAKE_TEST_000366,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),1,21.40,80.40,7.11,,water_quality_test,lake_testing
+LAKE_TEST_000367,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),2,19.90,74.30,6.77,,water_quality_test,lake_testing
+LAKE_TEST_000368,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),3,18.60,32.80,3.06,,water_quality_test,lake_testing
+LAKE_TEST_000369,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),4,14.70,3.50,0.35,,water_quality_test,lake_testing
+LAKE_TEST_000370,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),5,11.10,2.00,0.22,,water_quality_test,lake_testing
+LAKE_TEST_000371,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),6,8.50,1.40,0.16,,water_quality_test,lake_testing
+LAKE_TEST_000372,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),7,7.80,1.00,0.12,,water_quality_test,lake_testing
+LAKE_TEST_000373,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),8,7.50,0.80,0.10,,water_quality_test,lake_testing
+LAKE_TEST_000374,44.930011,-77.715616,IESF_0347,Core_Park,Woods Lake,"GW, JW","Tuesday, September 3, 2024",3:00:00 PM,20,2,6.66,3.5 (secchi),9,7.30,0.70,0.09,,water_quality_test,lake_testing
+LAKE_TEST_000375,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,0,17.90,103.00,9.85,,water_quality_test,lake_testing
+LAKE_TEST_000376,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,1,9.70,74.90,8.50,,water_quality_test,lake_testing
+LAKE_TEST_000377,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,2,9.60,74.20,8.46,,water_quality_test,lake_testing
+LAKE_TEST_000378,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,3,9.50,73.80,8.43,,water_quality_test,lake_testing
+LAKE_TEST_000379,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,4,9.50,73.70,8.42,,water_quality_test,lake_testing
+LAKE_TEST_000380,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,5,9.50,73.50,8.40,,water_quality_test,lake_testing
+LAKE_TEST_000381,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,6,9.40,72.70,8.33,,water_quality_test,lake_testing
+LAKE_TEST_000382,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,7,9.40,72.50,8.31,,water_quality_test,lake_testing
+LAKE_TEST_000383,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,8,8.70,4.90,0.52,,water_quality_test,lake_testing
+LAKE_TEST_000384,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,9,8.30,2.70,0.32,,water_quality_test,lake_testing
+LAKE_TEST_000385,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,10,8.20,2.50,0.29,,water_quality_test,lake_testing
+LAKE_TEST_000386,44.93017,-77.715374,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, November 5, 2024",2:00:00 PM,16,7,,,11,8.00,2.40,0.28,,water_quality_test,lake_testing
+LAKE_TEST_000387,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,0,0.50,78.40,11.31,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000388,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,1,3.30,69.60,9.23,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000389,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,2,3.80,67.60,8.88,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000390,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,3,4.00,56.40,7.36,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000391,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,4,4.20,51.10,6.64,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000392,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,5,4.30,37.60,4.83,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000393,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,6,4.20,37.30,4.86,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000394,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,7,4.10,36.70,4.79,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000395,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,8,4.20,27.60,3.59,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000396,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,9,4.30,15.00,1.94,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000397,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,10,4.60,5.60,0.70,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000398,44.930255,-77.715805,IESF_0347,Core_Park,Woods Lake,GW,"Monday, January 6, 2025",11:45:00 AM,-10,5,,,11,4.60,4.30,0.55,near deep point,water_quality_test,lake_testing
+LAKE_TEST_000399,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,0,14.20,102.80,10.56,,water_quality_test,lake_testing
+LAKE_TEST_000400,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,1,14.00,103.90,10.72,,water_quality_test,lake_testing
+LAKE_TEST_000401,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,2,12.70,92.70,9.94,,water_quality_test,lake_testing
+LAKE_TEST_000402,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,3,11.10,80.20,8.81,,water_quality_test,lake_testing
+LAKE_TEST_000403,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,4,9.30,62.20,7.11,,water_quality_test,lake_testing
+LAKE_TEST_000404,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,5,7.10,33.10,4.02,,water_quality_test,lake_testing
+LAKE_TEST_000405,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,6,6.20,15.10,1.85,,water_quality_test,lake_testing
+LAKE_TEST_000406,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,7,5.90,6.20,0.77,,water_quality_test,lake_testing
+LAKE_TEST_000407,44.930375,-77.716041,IESF_0347,Core_Park,Woods Lake,JB,"Tuesday, May 6, 2025",9:50:00 AM,15,3,,,8,5.70,3.60,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000408,44.929982,-77.714401,IESF_0347,Core_Park,Woods Lake Dam Outflow,JB,"Tuesday, May 6, 2025",10:30:00 AM,15,4,,,0,14.40,100.30,10.29,,water_quality_test,lake_testing
+LAKE_TEST_000409,44.929982,-77.714401,IESF_0347,Core_Park,Woods Lake Dam Outflow,JB,"Tuesday, May 6, 2025",10:30:00 AM,15,4,,,1,13.30,82.10,8.62,,water_quality_test,lake_testing
+LAKE_TEST_000410,44.927209,-77.718198,IESF_0347,Core_Park,Woods Lake SW Outflow,JB,"Tuesday, May 6, 2025",10:44:00 AM,15,3,,,0,14.80,79.20,8.08,,water_quality_test,lake_testing
+LAKE_TEST_000411,44.927209,-77.718198,IESF_0347,Core_Park,Woods Lake SW Outflow,JB,"Tuesday, May 6, 2025",10:44:00 AM,15,3,,,1,10.50,9.40,1.06,,water_quality_test,lake_testing
+LAKE_TEST_000412,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,0,0.80,76.50,10.85,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000413,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,1,2.30,46.30,6.34,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000414,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,2,4.00,19.10,2.49,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000415,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,3,4.20,15.00,1.94,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000416,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,4,4.20,11.50,1.49,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000417,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,5,4.20,6.80,0.87,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000418,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,6,4.40,5.30,0.67,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000419,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,7,4.40,4.50,0.56,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000420,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,8,4.60,3.90,0.50,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000421,44.930095,-77.715733,IESF_0347,Core_Park,Woods Lake,GW,"Tuesday, March 18, 2025",3:00:00 PM,4,5,,,9,4.50,3.60,0.46,"ice thickness 6-8"", poor",water_quality_test,lake_testing
+LAKE_TEST_000422,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,0,0.80,64.40,9.22,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000423,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,1,2.80,58.50,7.90,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000424,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,2,3.80,45.50,5.96,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000425,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,3,4.30,30.60,3.96,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000426,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,4,4.40,22.00,2.85,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000427,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,5,4.40,20.10,2.59,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000428,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,6,4.30,15.10,1.96,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000429,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,7,4.30,8.20,1.07,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000430,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,8,4.30,5.40,0.68,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000431,44.930232,-77.715831,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:15:00 AM,-6,5,,,9,4.50,4.00,0.51,Deeps Spot,water_quality_test,lake_testing
+LAKE_TEST_000432,44.929782,-77.71505,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:45:00 AM,-6,5,,,0,0.40,58.20,8.40,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000433,44.929782,-77.71505,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:45:00 AM,-6,5,,,1,2.30,57.50,7.87,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000434,44.929782,-77.71505,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:45:00 AM,-6,5,,,2,3.90,36.80,4.80,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000435,44.929782,-77.71505,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:45:00 AM,-6,5,,,3,4.20,28.70,3.73,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000436,44.929782,-77.71505,IESF_0347,Core_Park,Woods Lake,,"Tuesday, February 4, 2025",11:45:00 AM,-6,5,,,4,4.30,25.40,3.28,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000437,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,0,0.60,52.20,7.75,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000438,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,1,2.60,45.50,6.05,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000439,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,2,3.40,43.30,5.64,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000440,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,3,3.70,36.90,4.77,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000441,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,4,3.80,27.30,3.53,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000442,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,5,3.80,20.10,2.06,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000443,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,6,3.90,19.30,2.48,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000444,44.94207,-77.61332,IESF_0384,Core_Park,McFee Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,7,4.00,18.80,2.41,"Previously stocked with Brook Trout, 1951 and 1954",water_quality_test,lake_testing
+LAKE_TEST_000445,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,0,20.60,100.00,8.99,,water_quality_test,lake_testing
+LAKE_TEST_000446,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,1,20.60,98.30,8.84,,water_quality_test,lake_testing
+LAKE_TEST_000447,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,2,20.60,99.40,8.95,,water_quality_test,lake_testing
+LAKE_TEST_000448,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,3,20.60,99.70,8.97,,water_quality_test,lake_testing
+LAKE_TEST_000449,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,4,20.50,101.90,9.19,,water_quality_test,lake_testing
+LAKE_TEST_000450,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,5,18.00,159.60,15.06,,water_quality_test,lake_testing
+LAKE_TEST_000451,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,6,13.10,132.60,13.74,,water_quality_test,lake_testing
+LAKE_TEST_000452,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,7,9.30,16.50,1.93,,water_quality_test,lake_testing
+LAKE_TEST_000453,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,8,7.10,0.60,0.08,,water_quality_test,lake_testing
+LAKE_TEST_000454,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,9,6.70,0.70,0.09,,water_quality_test,lake_testing
+LAKE_TEST_000455,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,10,5.70,0.80,0.10,,water_quality_test,lake_testing
+LAKE_TEST_000456,44.941428,-77.693362,IESF_0377,Core_Park,Mcfee lake,GW,"Sunday, August 20, 2023",11:00:00 AM,12,4,,,11,5.60,1.00,0.12,,water_quality_test,lake_testing
+LAKE_TEST_000457,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,0,0.60,49.30,7.07,,water_quality_test,lake_testing
+LAKE_TEST_000458,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,1,3.20,48.80,6.47,,water_quality_test,lake_testing
+LAKE_TEST_000459,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,2,3.80,47.30,6.23,,water_quality_test,lake_testing
+LAKE_TEST_000460,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,3,3.90,46.90,6.16,,water_quality_test,lake_testing
+LAKE_TEST_000461,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,4,4.00,30.10,3.94,,water_quality_test,lake_testing
+LAKE_TEST_000462,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,5,4.20,6.90,0.85,,water_quality_test,lake_testing
+LAKE_TEST_000463,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,6,4.30,4.40,0.57,,water_quality_test,lake_testing
+LAKE_TEST_000464,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,7,4.30,3.50,0.47,,water_quality_test,lake_testing
+LAKE_TEST_000465,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,8,4.30,3.20,0.40,,water_quality_test,lake_testing
+LAKE_TEST_000466,44.94142,-77.693055,IESF_0377,Core_Park,McFee,GW,"Thursday, February 29, 2024",2:30:00 PM,-11,6,,Mostly poor,9,4.30,2.60,0.35,,water_quality_test,lake_testing
+LAKE_TEST_000467,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),0,25.80,109.00,8.98,,water_quality_test,lake_testing
+LAKE_TEST_000468,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),1,22.80,106.60,9.18,,water_quality_test,lake_testing
+LAKE_TEST_000469,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),2,22.20,104.70,9.13,,water_quality_test,lake_testing
+LAKE_TEST_000470,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),3,21.50,102.70,9.07,,water_quality_test,lake_testing
+LAKE_TEST_000471,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),4,20.20,99.70,9.05,,water_quality_test,lake_testing
+LAKE_TEST_000472,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),5,15.30,120.80,12.16,,water_quality_test,lake_testing
+LAKE_TEST_000473,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),6,11.40,112.00,12.28,,water_quality_test,lake_testing
+LAKE_TEST_000474,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),7,7.90,9.00,1.01,,water_quality_test,lake_testing
+LAKE_TEST_000475,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),8,7.00,5.50,0.64,,water_quality_test,lake_testing
+LAKE_TEST_000476,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),9,6.10,3.30,0.39,,water_quality_test,lake_testing
+LAKE_TEST_000477,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),10,5.70,2.20,0.27,,water_quality_test,lake_testing
+LAKE_TEST_000478,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),11,5.30,1.70,0.21,,water_quality_test,lake_testing
+LAKE_TEST_000479,44.941837,-77.694048,IESF_0377,Core_Park,McFee Lake,GW MW,"Monday, August 26, 2024",3:15:00 PM,30,3,7.20,4 (secchi),12,5.00,1.30,0.16,,water_quality_test,lake_testing
+LAKE_TEST_000480,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,0,10.10,89.60,10.08,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000481,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,1,9.80,88.50,10.04,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000482,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,2,9.70,87.90,10.02,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000483,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,3,9.60,87.90,10.02,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000484,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,4,9.60,87.70,10.00,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000485,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,5,9.50,86.10,9.82,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000486,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,6,9.50,84.60,9.66,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000487,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,7,9.40,81.20,9.31,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000488,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,8,8.70,38.80,4.37,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000489,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,9,6.60,3.40,0.42,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000490,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,10,5.90,2.70,0.34,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000491,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,11,5.40,2.30,0.29,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000492,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,12,5.10,2.00,0.26,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000493,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,13,5.00,1.90,0.23,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000494,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,14,5.00,1.70,0.22,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000495,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,15,5.10,1.60,0.20,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000496,44.942055,-77.694062,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:30:00 PM,18,5,,,16,5.10,1.60,0.20,near deepest point,water_quality_test,lake_testing
+LAKE_TEST_000497,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,0,10.30,89.60,10.06,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000498,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,1,9.80,88.50,10.05,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000499,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,2,9.60,87.80,10.00,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000500,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,3,9.60,87.20,10.00,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000501,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,4,9.50,86.70,9.95,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000502,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,5,9.50,86.30,9.89,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000503,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,6,9.40,80.70,9.84,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000504,44.942462,-77.694798,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",12:50:00 PM,17,5,,,7,8.90,57.10,9.24,near north inflow,water_quality_test,lake_testing
+LAKE_TEST_000505,44.940885,-77.69131,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",1:00:00 PM,18,5,,,0,11.10,91.90,10.11,near south outflow (cave),water_quality_test,lake_testing
+LAKE_TEST_000506,44.940885,-77.69131,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",1:00:00 PM,18,5,,,1,10.80,91.30,10.13,near south outflow (cave),water_quality_test,lake_testing
+LAKE_TEST_000507,44.940885,-77.69131,IESF_0377,Core_Park,McFee Lake,GW ,"Wednesday, October 30, 2024",1:00:00 PM,18,5,,,2,10.60,90.00,10.13,near south outflow (cave),water_quality_test,lake_testing
+LAKE_TEST_000508,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,0,0.30,10.62,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000509,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,1,2.50,9.15,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000510,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,2,3.60,8.47,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000511,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,3,3.80,8.19,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000512,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,4,3.80,8.09,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000513,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,5,3.90,7.99,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000514,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,6,3.90,7.92,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000515,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,7,3.90,7.39,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000516,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,8,4.20,0.86,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000517,44.94132,-77.692572,IESF_0377,Core_Park,McFee Lake,GW ,"Monday, January 6, 2025",2:00:00 PM,-10,4,,,9,4.40,0.68,,near dropoff (ice unreliable),water_quality_test,lake_testing
+LAKE_TEST_000518,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,0,0.60,70.40,10.00,,water_quality_test,lake_testing
+LAKE_TEST_000519,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,1,2.50,60.30,8.19,,water_quality_test,lake_testing
+LAKE_TEST_000520,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,2,3.70,53.30,6.96,,water_quality_test,lake_testing
+LAKE_TEST_000521,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,3,3.90,49.40,6.48,,water_quality_test,lake_testing
+LAKE_TEST_000522,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,4,3.90,47.90,6.28,,water_quality_test,lake_testing
+LAKE_TEST_000523,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,5,4.20,13.30,1.70,,water_quality_test,lake_testing
+LAKE_TEST_000524,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,6,4.20,8.50,1.09,,water_quality_test,lake_testing
+LAKE_TEST_000525,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,7,4.10,5.90,0.76,,water_quality_test,lake_testing
+LAKE_TEST_000526,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,8,4.20,5.30,0.70,,water_quality_test,lake_testing
+LAKE_TEST_000527,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,9,4.10,6.40,0.83,,water_quality_test,lake_testing
+LAKE_TEST_000528,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,10,4.10,6.00,0.78,,water_quality_test,lake_testing
+LAKE_TEST_000529,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,11,4.10,5.60,0.71,,water_quality_test,lake_testing
+LAKE_TEST_000530,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,12,4.20,7.10,0.94,,water_quality_test,lake_testing
+LAKE_TEST_000531,44.941462,-77.692775,IESF_0377,Core_Park,McFee Lake,GW ,"Tuesday, March 18, 2025",1:45:00 PM,4,6,,Poor,13,4.30,,,,water_quality_test,lake_testing
+LAKE_TEST_000532,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,0,-0.10,65.40,9.55,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000533,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,1,2.60,57.40,7.76,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000534,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,2,3.40,59.90,7.97,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000535,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,3,3.60,59.00,7.82,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000536,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,4,3.60,58.70,7.77,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000537,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,5,3.70,57.90,7.64,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000538,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,6,3.90,52.10,6.83,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000539,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,7,4.10,38.40,5.02,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000540,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,8,4.20,9.80,1.27,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000541,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,9,4.20,7.00,0.91,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000542,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,10,4.20,5.70,0.73,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000543,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,11,4.20,5.10,0.66,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000544,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,12,4.20,4.60,0.60,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000545,44.941588,-77.693342,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",2:30:00 PM,,5,,,13,4.20,4.50,0.59,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000546,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,0,0.20,60.20,8.75,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000547,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,1,3.10,59.30,7.95,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000548,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,2,3.50,58.70,7.76,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000549,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,3,3.60,57.80,7.65,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000550,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,4,3.60,57.40,7.58,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000551,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,5,3.60,56.90,7.52,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000552,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,6,3.80,57.50,6.77,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000553,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,7,4.10,35.20,4.59,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000554,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,8,4.20,9.20,1.20,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000555,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,9,4.20,6.60,0.85,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000556,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,10,4.20,5.40,0.69,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000557,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,11,4.20,4.70,0.60,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000558,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,12,4.20,4.70,0.55,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000559,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,13,4.20,3.90,0.57,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000560,44.942145,-77.694587,IESF_0377,Core_Park,Mcfee lake,GW,"Tuesday, February 4, 2025",3:00:00 PM,,5,,,14,4.40,3.70,0.48,Near Inflow,water_quality_test,lake_testing
+LAKE_TEST_000561,44.904637,-77.668985,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:08:00 PM,18,2,,,0,15.70,107.30,10.76,Outflow,water_quality_test,lake_testing
+LAKE_TEST_000562,44.904637,-77.668985,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:08:00 PM,18,2,,,1,14.60,109.60,11.14,Outflow,water_quality_test,lake_testing
+LAKE_TEST_000563,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,0,15.50,104.80,10.40,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000564,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,1,14.80,104.70,10.62,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000565,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,2,12.60,105.40,11.24,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000566,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,3,10.60,103.60,11.63,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000567,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,4,8.10,80.90,10.31,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000568,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,5,6.90,59.30,7.30,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000569,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,6,5.50,31.20,3.89,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000570,44.90565,-77.669337,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:20:00 PM,18,2,,,7,5.20,3.60,0.51,Deep Spot,water_quality_test,lake_testing
+LAKE_TEST_000571,44.906372,-77.670113,IESF_0267,Core_Park,Mcfee lake,GW,"Tuesday, May 6, 2025",3:44:00 PM,18,2,,mostly poor,0,16.10,94.20,9.18,Inflow,water_quality_test,lake_testing
+LAKE_TEST_000572,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,0,0.80,22.80,3.22,,water_quality_test,lake_testing
+LAKE_TEST_000573,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,1,3.70,16.70,2.19,,water_quality_test,lake_testing
+LAKE_TEST_000574,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,2,4.00,14.80,1.94,,water_quality_test,lake_testing
+LAKE_TEST_000575,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,3,4.10,15.10,1.97,,water_quality_test,lake_testing
+LAKE_TEST_000576,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,4,4.00,15.40,2.03,,water_quality_test,lake_testing
+LAKE_TEST_000577,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,5,4.10,12.00,1.54,,water_quality_test,lake_testing
+LAKE_TEST_000578,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,6,4.10,9.20,1.19,,water_quality_test,lake_testing
+LAKE_TEST_000579,44.90428,-77.670158,IESF_0267,Core_Park,Fish Lake,GW,"Friday, March 1, 2024",3:00:00 PM,6,4,,,7,4.20,2.00,0.26,,water_quality_test,lake_testing
+LAKE_TEST_000580,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,0,22.40,98.70,8.56,,water_quality_test,lake_testing
+LAKE_TEST_000581,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,1,21.50,93.10,8.21,,water_quality_test,lake_testing
+LAKE_TEST_000582,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,2,21.30,95.50,8.49,,water_quality_test,lake_testing
+LAKE_TEST_000583,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,3,20.80,94.00,8.44,,water_quality_test,lake_testing
+LAKE_TEST_000584,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,4,19.50,71.40,6.57,,water_quality_test,lake_testing
+LAKE_TEST_000585,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,5,16.00,4.00,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000586,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,6,11.80,3.80,0.40,,water_quality_test,lake_testing
+LAKE_TEST_000587,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,7,11.70,2.10,0.23,,water_quality_test,lake_testing
+LAKE_TEST_000588,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,8,9.60,1.50,0.18,,water_quality_test,lake_testing
+LAKE_TEST_000589,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,9,8.10,1.20,0.14,,water_quality_test,lake_testing
+LAKE_TEST_000590,44.904318,-77.670197,IESF_0267,Core_Park,Fish Lake,GW MW,"Thursday, August 29, 2024",2:15:00 PM,21,4,7.60,3.75,10,7.80,1.00,0.12,,water_quality_test,lake_testing
+LAKE_TEST_000591,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,0,0.80,60.10,8.38,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000592,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,1,1.60,62.80,8.56,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000593,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,2,2.10,55.40,7.46,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000594,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,3,2.50,55.70,7.42,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000595,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,4,2.60,50.90,6.75,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000596,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,5,2.70,52.70,6.98,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000597,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,6,2.70,47.10,6.41,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000598,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,7,2.80,42.00,5.56,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000599,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,8,2.80,38.20,5.04,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000600,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,9,2.90,31.70,4.18,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000601,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,10,3.00,17.30,2.26,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000602,44.92419,-77.6944,IESF_0321,Core_Park,Jocko lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,11,3.20,13.30,1.74,"Previously stocked with Brook Trout, 1947 to 1957",water_quality_test,lake_testing
+LAKE_TEST_000603,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,0,19.80,83.00,7.67,,water_quality_test,lake_testing
+LAKE_TEST_000604,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,1,19.60,83.00,7.58,,water_quality_test,lake_testing
+LAKE_TEST_000605,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,2,19.40,82.30,7.56,,water_quality_test,lake_testing
+LAKE_TEST_000606,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,3,18.30,33.30,3.12,,water_quality_test,lake_testing
+LAKE_TEST_000607,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,4,14.30,2.60,0.21,,water_quality_test,lake_testing
+LAKE_TEST_000608,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,5,10.70,10.10,1.08,,water_quality_test,lake_testing
+LAKE_TEST_000609,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,6,8.10,14.10,1.65,,water_quality_test,lake_testing
+LAKE_TEST_000610,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,7,6.80,16.80,2.04,,water_quality_test,lake_testing
+LAKE_TEST_000611,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,8,6.30,16.60,2.06,,water_quality_test,lake_testing
+LAKE_TEST_000612,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,9,5.90,15.10,1.91,,water_quality_test,lake_testing
+LAKE_TEST_000613,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,10,5.70,11.50,1.47,,water_quality_test,lake_testing
+LAKE_TEST_000614,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,11,5.40,2.60,0.34,,water_quality_test,lake_testing
+LAKE_TEST_000615,44.924482,-77.694173,IESF_0321,Core_Park,Jocko lake,"GW, MW","Thursday, September 14, 2023",1:30:00 PM,13,4,,,12,5.40,1.20,0.16,,water_quality_test,lake_testing
+LAKE_TEST_000616,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,0,0.50,77.80,11.02,,water_quality_test,lake_testing
+LAKE_TEST_000617,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,1,1.90,75.10,10.38,,water_quality_test,lake_testing
+LAKE_TEST_000618,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,2,3.10,70.30,9.44,,water_quality_test,lake_testing
+LAKE_TEST_000619,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,3,3.30,63.40,8.47,,water_quality_test,lake_testing
+LAKE_TEST_000620,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,4,3.30,58.00,7.72,,water_quality_test,lake_testing
+LAKE_TEST_000621,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,5,3.40,56.00,7.46,,water_quality_test,lake_testing
+LAKE_TEST_000622,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,6,3.50,55.90,7.43,,water_quality_test,lake_testing
+LAKE_TEST_000623,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,7,3.50,55.80,7.41,,water_quality_test,lake_testing
+LAKE_TEST_000624,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,8,3.50,55.60,7.38,,water_quality_test,lake_testing
+LAKE_TEST_000625,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,9,3.50,53.10,7.04,,water_quality_test,lake_testing
+LAKE_TEST_000626,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,10,3.60,48.70,6.45,,water_quality_test,lake_testing
+LAKE_TEST_000627,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,11,3.50,40.00,5.32,,water_quality_test,lake_testing
+LAKE_TEST_000628,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,12,3.50,31.10,4.12,,water_quality_test,lake_testing
+LAKE_TEST_000629,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,13,3.50,5.10,0.70,,water_quality_test,lake_testing
+LAKE_TEST_000630,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,14,3.50,1.80,0.24,,water_quality_test,lake_testing
+LAKE_TEST_000631,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,15,3.50,0.90,0.12,,water_quality_test,lake_testing
+LAKE_TEST_000632,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,16,3.50,0.60,0.08,,water_quality_test,lake_testing
+LAKE_TEST_000633,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,17,3.70,0.40,0.05,,water_quality_test,lake_testing
+LAKE_TEST_000634,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,18,3.90,0.10,0.01,,water_quality_test,lake_testing
+LAKE_TEST_000635,44.924877,-77.691812,IESF_0321,Core_Park,Jocko Lake,GW,"Friday, March 1, 2024",10:45:00 AM,-5,3,,,19,4.00,0.00,0.00,,water_quality_test,lake_testing
+LAKE_TEST_000636,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,0,22.80,99.00,8.52,,water_quality_test,lake_testing
+LAKE_TEST_000637,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,1,22.50,97.00,8.45,,water_quality_test,lake_testing
+LAKE_TEST_000638,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,2,20.00,82.50,7.49,,water_quality_test,lake_testing
+LAKE_TEST_000639,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,3,18.40,54.60,5.15,,water_quality_test,lake_testing
+LAKE_TEST_000640,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,4,14.30,5.60,0.54,,water_quality_test,lake_testing
+LAKE_TEST_000641,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,5,11.10,14.30,1.62,,water_quality_test,lake_testing
+LAKE_TEST_000642,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,6,9.20,19.30,2.25,,water_quality_test,lake_testing
+LAKE_TEST_000643,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,7,7.70,19.40,2.32,,water_quality_test,lake_testing
+LAKE_TEST_000644,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,8,7.10,16.20,1.96,,water_quality_test,lake_testing
+LAKE_TEST_000645,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,9,6.70,9.30,1.13,,water_quality_test,lake_testing
+LAKE_TEST_000646,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,10,6.50,2.60,0.30,,water_quality_test,lake_testing
+LAKE_TEST_000647,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,11,6.30,1.10,0.13,,water_quality_test,lake_testing
+LAKE_TEST_000648,44.924618,-77.691687,IESF_0321,Core_Park,Jocko Lake,GW MW,"Wednesday, August 28, 2024",3:15:00 PM,17,3,7.83,1.5,12,6.20,0.60,0.07,,water_quality_test,lake_testing
+LAKE_TEST_000649,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,0,9.10,85.20,9.81,deep point,water_quality_test,lake_testing
+LAKE_TEST_000650,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,1,9.10,84.80,9.79,deep point,water_quality_test,lake_testing
+LAKE_TEST_000651,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,2,9.00,84.40,9.75,deep point,water_quality_test,lake_testing
+LAKE_TEST_000652,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,3,8.90,83.90,9.71,deep point,water_quality_test,lake_testing
+LAKE_TEST_000653,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,4,8.90,83.30,9.66,deep point,water_quality_test,lake_testing
+LAKE_TEST_000654,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,5,8.90,82.60,9.57,deep point,water_quality_test,lake_testing
+LAKE_TEST_000655,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,6,8.70,76.90,8.94,deep point,water_quality_test,lake_testing
+LAKE_TEST_000656,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,7,8.60,67.20,7.87,deep point,water_quality_test,lake_testing
+LAKE_TEST_000657,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,8,6.80,5.30,0.65,deep point,water_quality_test,lake_testing
+LAKE_TEST_000658,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,9,6.60,4.10,0.49,deep point,water_quality_test,lake_testing
+LAKE_TEST_000659,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,10,6.40,3.40,0.42,deep point,water_quality_test,lake_testing
+LAKE_TEST_000660,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,11,6.30,3.00,0.37,deep point,water_quality_test,lake_testing
+LAKE_TEST_000661,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,12,6.30,2.70,0.33,deep point,water_quality_test,lake_testing
+LAKE_TEST_000662,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,13,6.30,2.50,0.31,deep point,water_quality_test,lake_testing
+LAKE_TEST_000663,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,14,6.30,2.30,0.27,deep point,water_quality_test,lake_testing
+LAKE_TEST_000664,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,15,6.20,2.10,0.25,deep point,water_quality_test,lake_testing
+LAKE_TEST_000665,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,16,6.20,1.90,0.24,deep point,water_quality_test,lake_testing
+LAKE_TEST_000666,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,17,6.20,1.80,0.22,deep point,water_quality_test,lake_testing
+LAKE_TEST_000667,44.924772,-77.691713,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",10:50:00 AM,13,4,7.83,1.5,18,6.20,1.70,0.21,deep point,water_quality_test,lake_testing
+LAKE_TEST_000668,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,0,9.30,84.60,9.77,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000669,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,1,9.20,84.00,9.68,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000670,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,2,9.00,83.20,9.60,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000671,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,3,8.90,82.20,9.53,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000672,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,4,8.80,79.40,9.24,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000673,44.923152,-77.692468,IESF_0321,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:15:00 AM,14,4,7.83,1.5,5,8.80,78.40,9.11,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000674,44.92456,-77.6893,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:30:00 AM,14,4,7.83,1.5,0,9.60,85.80,9.79,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000675,44.92456,-77.6893,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:30:00 AM,14,4,7.83,1.5,1,9.30,85.10,9.77,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000676,44.92456,-77.6893,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:30:00 AM,14,4,7.83,1.5,2,9.20,84.50,9.72,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000677,44.92456,-77.6893,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:30:00 AM,14,4,7.83,1.5,3,9.20,84.10,9.68,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000678,44.92456,-77.6893,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, October 30, 2024",11:30:00 AM,14,4,7.83,1.5,4,9.10,81.70,9.45,near south inflow,water_quality_test,lake_testing
+LAKE_TEST_000679,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,0,0.50,95.80,13.86,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000680,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,1,2.00,87.80,12.06,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000681,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,2,2.60,84.80,11.51,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000682,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,3,2.70,82.60,11.19,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000683,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,4,2.80,82.00,11.11,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000684,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,5,2.80,81.60,11.03,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000685,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,6,2.90,79.10,10.66,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000686,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,7,3.00,78.80,10.61,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000687,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,8,3.00,78.60,10.57,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000688,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,9,3.10,78.00,10.48,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000689,44.92543,-77.690148,IESF_0322,Core_Park,Jocko Lake,GW,"Wednesday, January 8, 2025",12:30:00 PM,-13,4,,,10,3.30,7.40,0.99,near deep point (dropoff),water_quality_test,lake_testing
+LAKE_TEST_000690,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,0,0.60,84.60,12.16,,water_quality_test,lake_testing
+LAKE_TEST_000691,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,1,1.70,81.20,11.22,,water_quality_test,lake_testing
+LAKE_TEST_000692,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,2,2.80,75.20,10.08,,water_quality_test,lake_testing
+LAKE_TEST_000693,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,3,3.10,70.50,9.50,,water_quality_test,lake_testing
+LAKE_TEST_000694,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,4,3.20,67.60,9.45,,water_quality_test,lake_testing
+LAKE_TEST_000695,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,5,3.20,65.80,8.70,,water_quality_test,lake_testing
+LAKE_TEST_000696,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,6,3.30,60.10,8.01,,water_quality_test,lake_testing
+LAKE_TEST_000697,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,7,3.30,56.40,7.50,,water_quality_test,lake_testing
+LAKE_TEST_000698,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,8,3.30,48.90,6.38,,water_quality_test,lake_testing
+LAKE_TEST_000699,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,9,3.40,46.80,6.24,,water_quality_test,lake_testing
+LAKE_TEST_000700,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,10,3.40,32.90,4.36,,water_quality_test,lake_testing
+LAKE_TEST_000701,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,11,3.50,20.20,2.67,,water_quality_test,lake_testing
+LAKE_TEST_000702,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,12,3.60,7.10,0.93,,water_quality_test,lake_testing
+LAKE_TEST_000703,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,13,3.60,5.70,0.75,,water_quality_test,lake_testing
+LAKE_TEST_000704,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,14,3.70,4.70,0.62,,water_quality_test,lake_testing
+LAKE_TEST_000705,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,15,3.70,3.90,0.50,,water_quality_test,lake_testing
+LAKE_TEST_000706,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,16,3.90,3.20,0.42,,water_quality_test,lake_testing
+LAKE_TEST_000707,44.924728,-77.691592,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, March 18, 2025",11:50:00 AM,2,5,,Mostly poor,17,4.20,2.70,0.35,,water_quality_test,lake_testing
+LAKE_TEST_000708,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,0,-0.10,82.90,12.19,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000709,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,1,1.50,84.40,11.80,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000710,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,2,2.50,82.20,11.14,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000711,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,3,2.90,79.20,10.67,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000712,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,4,3.00,77.50,10.41,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000713,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,5,3.00,76.40,10.23,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000714,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,6,3.10,75.90,10.20,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000715,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,7,3.10,74.30,9.94,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000716,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,8,3.20,68.30,9.11,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000717,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,9,3.20,61.40,8.22,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000718,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,10,3.30,56.30,7.49,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000719,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,11,3.30,52.20,6.82,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000720,44.924875,-77.690985,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:15:00 PM,,5,,,12,3.50,18.50,2.45,Deep point,water_quality_test,lake_testing
+LAKE_TEST_000721,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,0,0.30,82.90,12.00,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000722,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,1,1.50,84.60,11.82,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000723,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,2,2.50,81.80,11.11,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000724,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,3,2.90,78.80,10.62,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000725,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,4,3.00,77.70,10.45,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000726,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,5,3.00,76.60,10.39,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000727,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, February 4, 2025",1:45:00 PM,,5,,,6,3.10,76.50,10.28,Near inflow,water_quality_test,lake_testing
+LAKE_TEST_000728,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,0,14.20,99.20,10.20,,water_quality_test,lake_testing
+LAKE_TEST_000729,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,1,14.00,99.40,10.24,,water_quality_test,lake_testing
+LAKE_TEST_000730,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,2,12.80,95.80,10.17,,water_quality_test,lake_testing
+LAKE_TEST_000731,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,3,12.10,94.30,10.15,,water_quality_test,lake_testing
+LAKE_TEST_000732,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,4,10.80,88.90,9.92,,water_quality_test,lake_testing
+LAKE_TEST_000733,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,5,8.50,81.30,9.51,,water_quality_test,lake_testing
+LAKE_TEST_000734,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,6,7.60,78.20,9.37,,water_quality_test,lake_testing
+LAKE_TEST_000735,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,7,6.80,74.90,9.14,,water_quality_test,lake_testing
+LAKE_TEST_000736,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,8,6.40,73.70,9.10,,water_quality_test,lake_testing
+LAKE_TEST_000737,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,9,6.10,71.70,8.90,,water_quality_test,lake_testing
+LAKE_TEST_000738,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,10,5.90,70.30,8.78,,water_quality_test,lake_testing
+LAKE_TEST_000739,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,11,5.80,69.40,8.68,,water_quality_test,lake_testing
+LAKE_TEST_000740,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,12,5.70,68.40,8.56,,water_quality_test,lake_testing
+LAKE_TEST_000741,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,13,5.70,67.20,8.40,,water_quality_test,lake_testing
+LAKE_TEST_000742,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,14,5.70,66.40,8.32,,water_quality_test,lake_testing
+LAKE_TEST_000743,44.923494,-77.692203,IESF_0321,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",2:05:00 PM,16,3,,,15,5.70,3.50,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000744,44.968218,-77.68858,IESF_0462,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",12:37:00 PM,16,3,,,0,14.30,94.70,9.66,Las Randonne Inflow,water_quality_test,lake_testing
+LAKE_TEST_000745,44.968218,-77.68858,IESF_0462,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",12:37:00 PM,16,3,,,1,13.40,97.40,10.17,Las Randonne Inflow,water_quality_test,lake_testing
+LAKE_TEST_000746,44.966614,-77.691473,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",12:37:00 PM,16,3,,,0,14.00,96.40,10.05,SE Inflow (E of 182),water_quality_test,lake_testing
+LAKE_TEST_000747,44.966614,-77.691473,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",12:37:00 PM,16,3,,,1,11.40,73.80,8.06,SE Inflow (E of 182),water_quality_test,lake_testing
+LAKE_TEST_000748,44.965242,-77.693326,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",1:10:00 PM,16,3,,,0,14.20,98.70,10.22,Inflow (W of 182),water_quality_test,lake_testing
+LAKE_TEST_000749,44.965242,-77.693326,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",1:10:00 PM,16,3,,,1,11.80,82.10,8.90,Inflow (W of 182),water_quality_test,lake_testing
+LAKE_TEST_000750,44.96585,-77.696492,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",1:25:00 PM,16,3,,,0,14.40,92.80,9.49,Inflow (E of 183),water_quality_test,lake_testing
+LAKE_TEST_000751,44.971847,-77.696724,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",1:41:00 PM,16,3,,,0,15.20,99.40,10.01,Las Randonne Inflow,water_quality_test,lake_testing
+LAKE_TEST_000752,44.971847,-77.696724,IESF_0461,Core_Park,Jocko Lake,GW,"Tuesday, May 6, 2025",1:41:00 PM,16,3,,,1,14.70,100.20,10.17,Las Randonne Inflow,water_quality_test,lake_testing
+LAKE_TEST_000753,44.90867,-77.66021,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,0,0.80,28.80,4.05,,water_quality_test,lake_testing
+LAKE_TEST_000754,44.90867,-77.66021,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,1,3.60,3.40,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000755,44.90867,-77.66021,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,2,4.20,2.90,0.37,,water_quality_test,lake_testing
+LAKE_TEST_000756,44.90867,-77.66021,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,3,4.40,2.20,0.28,,water_quality_test,lake_testing
+LAKE_TEST_000757,44.90867,-77.66021,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",,,,,,4,4.50,1.90,0.24,,water_quality_test,lake_testing
+LAKE_TEST_000758,44.90824,-77.65954,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:45:00 PM,,,,,0,0.50,32.60,4.58,,water_quality_test,lake_testing
+LAKE_TEST_000759,44.90824,-77.65954,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:45:00 PM,,,,,1,4.20,12.80,1.63,,water_quality_test,lake_testing
+LAKE_TEST_000760,44.90824,-77.65954,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:45:00 PM,,,,,2,5.10,7.10,0.89,,water_quality_test,lake_testing
+LAKE_TEST_000761,44.90824,-77.65954,IESF_0268,Core_Park,Twomile Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:45:00 PM,,,,,3,5.20,6.80,0.85,,water_quality_test,lake_testing
+LAKE_TEST_000762,44.90909,-77.660618,IESF_0296,Core_Park,Twomile Lake,GW,"Friday, March 1, 2024",12:36:00 PM,4,4,,Mostly poor,0,0.50,67.90,9.73,,water_quality_test,lake_testing
+LAKE_TEST_000763,44.90909,-77.660618,IESF_0296,Core_Park,Twomile Lake,GW,"Friday, March 1, 2024",12:36:00 PM,4,4,,Mostly poor,1,3.70,70.20,9.21,,water_quality_test,lake_testing
+LAKE_TEST_000764,44.90909,-77.660618,IESF_0296,Core_Park,Twomile Lake,GW,"Friday, March 1, 2024",12:36:00 PM,4,4,,Mostly poor,2,4.70,1.20,0.15,,water_quality_test,lake_testing
+LAKE_TEST_000765,44.91244,-77.660943,IESF_0296,Core_Park,Twomile Lake,GW MW,"Thursday, August 29, 2024",12:00:00 PM,20,4,8.52,0.5 (very silty & cloudy),0,22.60,112.00,9.75,,water_quality_test,lake_testing
+LAKE_TEST_000766,44.91244,-77.660943,IESF_0296,Core_Park,Twomile Lake,GW MW,"Thursday, August 29, 2024",12:00:00 PM,20,4,8.52,0.5 (very silty & cloudy),1,21.50,111.60,9.85,,water_quality_test,lake_testing
+LAKE_TEST_000767,44.91244,-77.660943,IESF_0296,Core_Park,Twomile Lake,GW MW,"Thursday, August 29, 2024",12:00:00 PM,20,4,8.52,0.5 (very silty & cloudy),2,21.20,109.60,9.72,,water_quality_test,lake_testing
+LAKE_TEST_000768,44.91244,-77.660943,IESF_0296,Core_Park,Twomile Lake,GW MW,"Thursday, August 29, 2024",12:00:00 PM,20,4,8.52,0.5 (very silty & cloudy),3,21.20,10.50,0.92,,water_quality_test,lake_testing
+LAKE_TEST_000769,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,0,21.40,89.20,7.89,,water_quality_test,lake_testing
+LAKE_TEST_000770,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,1,21.40,89.30,7.89,,water_quality_test,lake_testing
+LAKE_TEST_000771,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,2,20.50,83.00,7.46,,water_quality_test,lake_testing
+LAKE_TEST_000772,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,3,19.30,71.50,6.61,,water_quality_test,lake_testing
+LAKE_TEST_000773,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,4,17.10,61.80,5.96,,water_quality_test,lake_testing
+LAKE_TEST_000774,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,5,13.30,15.60,1.65,,water_quality_test,lake_testing
+LAKE_TEST_000775,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,6,9.10,1.80,0.20,,water_quality_test,lake_testing
+LAKE_TEST_000776,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,7,7.50,1.00,0.12,,water_quality_test,lake_testing
+LAKE_TEST_000777,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,8,6.70,0.60,0.07,,water_quality_test,lake_testing
+LAKE_TEST_000778,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,9,6.70,0.40,0.05,,water_quality_test,lake_testing
+LAKE_TEST_000779,44.93818,-77.630956,IESF_0383,Core_Park,South Lake,GW MW,"Wednesday, August 28, 2024",,15,3,7.54,2.2,10,6.60,0.10,0.02,,water_quality_test,lake_testing
+LAKE_TEST_000780,44.94727,-77.66894,IESF_0407,Core_Park,Buttermilk,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",2:45:00 PM,,,,,0,1.60,63.20,8.84,Previously stocked Brook Trout,water_quality_test,lake_testing
+LAKE_TEST_000781,44.94727,-77.66894,IESF_0407,Core_Park,Buttermilk,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",2:45:00 PM,,,,,1,4.60,35.80,4.65,Previously stocked Brook Trout,water_quality_test,lake_testing
+LAKE_TEST_000782,44.94727,-77.66894,IESF_0407,Core_Park,Buttermilk,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",2:45:00 PM,,,,,2,5.00,33.00,4.22,Previously stocked Brook Trout,water_quality_test,lake_testing
+LAKE_TEST_000783,44.94727,-77.66894,IESF_0407,Core_Park,Buttermilk,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",2:45:00 PM,,,,,3,5.50,19.10,2.42,Previously stocked Brook Trout,water_quality_test,lake_testing
+LAKE_TEST_000784,44.94727,-77.66894,IESF_0407,Core_Park,Buttermilk,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",2:45:00 PM,,,,,4,6.00,32.70,4.07,Previously stocked Brook Trout,water_quality_test,lake_testing
+LAKE_TEST_000785,44.935722,-77.65106,IESF_0353,Core_Park,Bea Lake,GW MW,"Tuesday, August 27, 2024",,28,3,8.30,Water clarity visible to the bottom. Lake depth not sufficient for test,0,25.00,129.80,10.75,"Floating bog mat. Really a wetland with an open water center. Black spruce, tamarack, cedar, graminoid, & sphagnum. White water lilies, cattails",water_quality_test,lake_testing
+LAKE_TEST_000786,44.935722,-77.65106,IESF_0353,Core_Park,Bea Lake,GW MW,"Tuesday, August 27, 2024",,28,3,8.30,Water clarity visible to the bottom. Lake depth not sufficient for test,1,24.80,133.00,11.03,"Floating bog mat. Really a wetland with an open water center. Black spruce, tamarack, cedar, graminoid, & sphagnum. White water lilies, cattails",water_quality_test,lake_testing
+LAKE_TEST_000787,44.935722,-77.65106,IESF_0353,Core_Park,Bea Lake,GW MW,"Tuesday, August 27, 2024",,28,3,8.30,Water clarity visible to the bottom. Lake depth not sufficient for test,2,23.60,117.80,10.11,"Floating bog mat. Really a wetland with an open water center. Black spruce, tamarack, cedar, graminoid, & sphagnum. White water lilies, cattails",water_quality_test,lake_testing
+LAKE_TEST_000788,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,0,0.20,52.50,7.47,,water_quality_test,lake_testing
+LAKE_TEST_000789,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,1,0.70,55.10,7.74,,water_quality_test,lake_testing
+LAKE_TEST_000790,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,2,2.20,47.60,6.43,,water_quality_test,lake_testing
+LAKE_TEST_000791,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,3,2.80,48.90,6.53,,water_quality_test,lake_testing
+LAKE_TEST_000792,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,4,3.00,49.80,6.58,,water_quality_test,lake_testing
+LAKE_TEST_000793,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,5,3.20,50.50,6.65,,water_quality_test,lake_testing
+LAKE_TEST_000794,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,6,3.20,47.10,6.17,,water_quality_test,lake_testing
+LAKE_TEST_000795,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,7,3.40,49.10,6.42,,water_quality_test,lake_testing
+LAKE_TEST_000796,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,8,3.40,49.00,6.34,,water_quality_test,lake_testing
+LAKE_TEST_000797,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,9,3.50,41.60,5.42,,water_quality_test,lake_testing
+LAKE_TEST_000798,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,10,3.50,43.70,5.68,,water_quality_test,lake_testing
+LAKE_TEST_000799,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,11,3.50,43.50,5.67,,water_quality_test,lake_testing
+LAKE_TEST_000800,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,12,3.50,43.10,5.62,,water_quality_test,lake_testing
+LAKE_TEST_000801,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,13,3.60,37.60,4.88,,water_quality_test,lake_testing
+LAKE_TEST_000802,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,14,3.60,38.50,4.99,,water_quality_test,lake_testing
+LAKE_TEST_000803,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,15,3.60,34.30,4.45,,water_quality_test,lake_testing
+LAKE_TEST_000804,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,16,3.70,30.90,4.01,,water_quality_test,lake_testing
+LAKE_TEST_000805,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,17,3.70,26.70,3.46,,water_quality_test,lake_testing
+LAKE_TEST_000806,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,18,3.70,24.80,3.22,,water_quality_test,lake_testing
+LAKE_TEST_000807,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,19,3.60,21.50,2.79,,water_quality_test,lake_testing
+LAKE_TEST_000808,44.94207,-77.61332,IESF_0384,Core_Park,Dixon Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",1:30:00 PM,,,,,20,3.70,11.20,1.45,,water_quality_test,lake_testing
+LAKE_TEST_000809,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,0,22.30,47.90,4.19,,water_quality_test,lake_testing
+LAKE_TEST_000810,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,1,18.60,8.50,0.78,,water_quality_test,lake_testing
+LAKE_TEST_000811,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,2,17.10,4.60,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000812,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,3,13.60,2.50,0.25,,water_quality_test,lake_testing
+LAKE_TEST_000813,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,4,9.90,1.20,0.14,,water_quality_test,lake_testing
+LAKE_TEST_000814,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,5,8.70,0.80,0.09,,water_quality_test,lake_testing
+LAKE_TEST_000815,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,6,7.20,0.40,0.05,,water_quality_test,lake_testing
+LAKE_TEST_000816,44.933523,-77.676733,IESF_0351,Core_Park,Hamm Lake,GW MW,"Tuesday, August 27, 2024",,28,3,6.60,1.2,7,7.00,0.30,0.04,,water_quality_test,lake_testing
+LAKE_TEST_000817,44.90964,-77.64803,IESF_0297,Core_Park,Mountain Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",12:30:00 PM,,,,,0,0.60,37.70,5.28,,water_quality_test,lake_testing
+LAKE_TEST_000818,44.90964,-77.64803,IESF_0297,Core_Park,Mountain Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",12:30:00 PM,,,,,1,2.50,25.10,3.34,,water_quality_test,lake_testing
+LAKE_TEST_000819,44.90964,-77.64803,IESF_0297,Core_Park,Mountain Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",12:30:00 PM,,,,,2,4.30,5.80,0.74,,water_quality_test,lake_testing
+LAKE_TEST_000820,44.90964,-77.64803,IESF_0297,Core_Park,Mountain Lake,Bri Naklicki / Fred McConnell,"Friday, December 15, 2023",12:30:00 PM,,,,,3,4.80,2.30,0.28,,water_quality_test,lake_testing
+LAKE_TEST_000821,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,0,0.80,30.50,4.32,,water_quality_test,lake_testing
+LAKE_TEST_000822,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,1,4.30,10.80,1.39,,water_quality_test,lake_testing
+LAKE_TEST_000823,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,2,4.70,7.40,0.93,,water_quality_test,lake_testing
+LAKE_TEST_000824,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,3,5.10,3.50,0.44,,water_quality_test,lake_testing
+LAKE_TEST_000825,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,4,5.10,1.40,0.19,,water_quality_test,lake_testing
+LAKE_TEST_000826,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,5,5.40,0.80,0.10,,water_quality_test,lake_testing
+LAKE_TEST_000827,44.909015,-77.647782,IESF_0297,Core_Park,Mountain Lake,GW,"Friday, March 1, 2024",10:46:00 AM,3,3,,,6,5.50,0.70,0.09,,water_quality_test,lake_testing
+LAKE_TEST_000828,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,0,21.10,81.80,7.29,,water_quality_test,lake_testing
+LAKE_TEST_000829,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,1,20.80,79.40,7.09,,water_quality_test,lake_testing
+LAKE_TEST_000830,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,2,20.70,70.00,6.28,,water_quality_test,lake_testing
+LAKE_TEST_000831,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,3,19.40,64.00,5.88,,water_quality_test,lake_testing
+LAKE_TEST_000832,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,4,17.40,6.20,0.58,,water_quality_test,lake_testing
+LAKE_TEST_000833,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,5,13.40,3.20,0.33,,water_quality_test,lake_testing
+LAKE_TEST_000834,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,6,11.20,2.20,0.23,,water_quality_test,lake_testing
+LAKE_TEST_000835,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,7,11.10,1.80,0.20,,water_quality_test,lake_testing
+LAKE_TEST_000836,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,8,10.90,1.60,0.18,,water_quality_test,lake_testing
+LAKE_TEST_000837,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,9,10.80,1.50,0.16,,water_quality_test,lake_testing
+LAKE_TEST_000838,44.909262,-77.647925,IESF_0297,Core_Park,Mountain Lake,GW MW,"Thursday, August 29, 2024",10:46:00 AM,14,3,7.05,2.1,10,10.70,1.40,0.15,,water_quality_test,lake_testing
